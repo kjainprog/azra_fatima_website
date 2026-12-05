@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Academic website of Azra Fatima, engineering educator and researcher in Electronics and Communication Engineering.">
+<title>Azra Fatima | Academic Website</title>
+<style>
+:root{--ink:#171717;--body:#414141;--muted:#777;--line:#e5e5e5;--active:#e5e3e5;--paper:#fff}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink)}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+.shell{width:min(100% - 56px,1000px);margin:0 auto;padding:66px 0 48px}
+header{margin-bottom:27px}
+h1{font:400 clamp(3.2rem,8vw,5.25rem)/1.05 Georgia,"Times New Roman",serif;letter-spacing:-.045em;margin:0 0 34px}
+nav{display:flex;align-items:center;gap:clamp(22px,6vw,70px);padding:0 10px 23px;flex-wrap:wrap}
+nav a{font:700 1.12rem Georgia,"Times New Roman",serif;letter-spacing:.13em;text-decoration:none;color:#111;padding:7px 12px;border-radius:5px}
+nav a:hover,nav a[aria-current=page]{background:var(--active)}
+main{min-height:390px}
+.home{display:grid;grid-template-columns:250px minmax(0,1fr);gap:42px;align-items:start;padding-top:2px}
+.teacher-art{width:100%;max-width:250px;height:auto;display:block;margin:2px auto 0}
+p{font-size:1.08rem;line-height:1.75;color:var(--body);margin:0 0 18px}
+h2{font:700 1.78rem/1.2 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;margin:2px 0 29px}
+h3{font:700 1.08rem/1.3 Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase;margin:29px 0 14px}
+.item{font-size:1.04rem;line-height:1.7;color:var(--body);margin:0 0 20px}
+.item strong{color:var(--ink)}
+.meta{color:var(--muted)}
+a.textlink{color:#4d555b;text-decoration:underline;text-underline-offset:3px}
+a.textlink:hover{color:#000}
+.cvrow{display:grid;grid-template-columns:155px minmax(0,1fr);gap:24px;margin:0 0 24px}
+.cvlabel{font-variant:small-caps;letter-spacing:.08em;color:#555}
+.actions{margin-top:25px}
+button{font:inherit;background:#fff;border:1px solid #aaa;padding:10px 15px;cursor:pointer}
+button:hover{background:#f4f4f4}
+footer{border-top:1px solid var(--line);margin-top:54px;padding-top:17px;color:#888;font-size:.88rem}
+@media(max-width:650px){.shell{width:calc(100% - 40px);padding:38px 0}.home{grid-template-columns:1fr;gap:20px}.teacher-art{max-width:220px;margin:0}.cvrow{grid-template-columns:1fr;gap:5px}nav{gap:8px;padding-left:0}nav a{font-size:1rem;padding:7px 9px}p{font-size:1.02rem}}
+@media print{nav,footer,.actions{display:none}.shell{width:100%;padding:0}main{min-height:0}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header>
+<h1>Azra Fatima</h1>
+<nav aria-label="Main navigation">
+<a href="#home" data-page="home">home</a>
+<a href="#research" data-page="research">research</a>
+<a href="#teaching" data-page="teaching">teaching</a>
+<a href="#cv" data-page="cv">cv</a>
+</nav>
+</header>
+<main id="content" tabindex="-1"></main>
+<footer>Azra Fatima · Electronics and Communication Engineering</footer>
+</div>
+<script>
+const illustration = "data:image/webp;base64,UklGRnAoAABXRUJQVlA4WAoAAAAgAAAAPQIAnQEASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgggiYAANCqAJ0BKj4CngE+MRiKRCIhoRDpXOQgAwS0t3QP5JTsDqD/wA19MMG2eJPd/vn4HSifTT8B5BD9P/N9YX949Mz0xelvzS+cL6if8bvy39p9Yeyk/F39e/I7vt/r/9t/bj+5epv4h8e/Tv67+zv5L/EF/S+BfzP+X/4/oZ/F/r198/r/7Ef239xvfz/F/1z8e/Qf8Z/fvQC/FP41/iv7r/eP8Z/d/2e9w/YQad5gXt59g/yv97/eb/F+e7+7egn5l/av9f/YPxL+wD+V/1j/Ifbn8s/6vwDfuP+19gH+Q/0v/Of3n8f/pT/hv+z/fv9H+33ss/NP8B/0v81/ofkJ/mH9T/4X9//x3/1/zf//+qP/4e1/9sP/p7m369f+wXiSFMABJCmAAkhTAASQpgAJIUwAEkKYACSFMABJCmAAkhTAASQpgAJIUwAEkKYACSFMABJCmAAkhTAAOWZPwCGeGHi+/C9XYXWtUuKFsqstC2VWWhbKl2KE4uJjKZwasHvZtZBM9ru0tCmaOlEnKQLgNNG6sFRdS7zfbwAkhTAASQpe4I14wDtoo8DMB/7ul+AbGUEJJQHHD1ZFy6pemQwU+2BAAkhTAASQpgAJIS24X2Mt6MtQ4Z+UVZCdV9hlvzKww6gtxigKg3Qx7b7b5aFsqstC2VWWhbJm7ljFuZRBa4H6mnVxyk1Y42QezByxYWB2pMABJCmAAkhTAASPxXf3HxxtiTUw8DdgHMOrj/hjtM96gSNtM+j/Ax3qIv43ZS2VWWhbKrJaDK9ehd/DDwdpBlsS2iXwd5M3cqpxhMtcYvrv9jJasXm8DQB6X9bzz2CrJxuS0LZVZaFsmyswonwsY+F4lJcLNAPlTt436Kmvoy3HPDnq19SrBh4H8SyUftSXmIWVa5JPB53GaSFMABJCUVSRulrjNFc/UJHWl3sgqFh2h+ryNNT5D7qGjNnDYj19DSN4e8zxc6aoq5XpJ42S/LM8DMcJA1U14fY+mSFMABJCl/p9b4F5CqoFxMyIDnwcUto3j7fI92sTlf6S02hMuCZaDB6OeJSSOVD9vACSFMAA6l70Xa875RxVURAKquQk3d8uaUG+T3wAEVVYUwAEkKYACR8Lh4HrhmocUKh2TLsr0jZ0UFuEHggAJIUwAEkKX+obv9ELmKvHPu4Xbhb14vtKmqj7LT/08GuVdpIUwAEkKX/7aUgP14f80OzY+w0TKZXsfRUYZyYO5ZRPtm4s1PJGf9hG4ulJV2TUTd3OVC6i52pOmidfZgjadQwGa2VWWhbKq48eJXGr2PZtZMp3MLJNBuzstdhn2i9nDUX/kBF+ABX70+nkKJRFlXR+/qNtTud6JIjQj3LTIPMVcxRdfpMlTv2rAASQpgAJHysTeQWLtsPScbv3pWCjVMfdJWNQ4D0wCFcBDEct4JznL+O3THlOebo2WsNnoP60FuHGjE2yOW0euTVTbizkv/36bnYxSjO7mhRxvpzDHUwjvaW+3gBJCl/lNPxA67hj/cYx5pujC8JdQXvRmoexQwzsMgDE8BWTA5MOe5cFmDB1hcIlKBFNeFW8wmbiAPP/6BIAB0EpkKF3gAJIUv/4kO5WKe+5kS3csJY8mvuD+KO95B5RnjrsjO2juwCAMs3pCmpVg6MumdLRV24hJy8/h5zx4ZLAd5EqW4fiVfj5lPwSgOgYfvFW8AJISgRILx6uYN5FSFZFvhDSeegcBNbypbiGURlJDSS1+a0s7zfbwAkhTAASQpgAJIUwAEkKYACSFMABJCmAAkhTAASQpgAJIUwAEkKYACSFMABJCmAAkhTAASQpgAJIUwAEkKYACSFMABJCl5gA/v/kmAAAAAAAAABM9huWg2dS5xHorNtq9v/vzMcwNBtyn0sMEeEo9yJQUXkrksAP/2P9uJ0AITSBHhe6X1r3aIbO82QWhclYP8DDeWXfnWYEM+n/p/wilLuhFrhFwhWIla2uW3+uei2ulwJojQB76TTiNt/lM3UdBzptTrMX02RigryCzt2TzAb5pqbldo6E3WJprisdbeWhGejrfDUxhXBUXj68m3Y7BKfB/1JfG5L77AAqHsrLB0B1KjbsQiMs9CE83306pG+PvyLYNdcYeuIdd6FdGOlxuXm3j1F9j+Wd2yvfZaLJGtyi5yQ8wcygS+R/t+h3jDXUC4ishwEm1OOVYOYZ3li+C16pCoIzwb2q/UT60E2Yd+8pl3w1kzgFdI6Qi/au9Lh8d8207V6NpuH6UBF/sqEgFhuC8jkWCVggjF6BOkDKgn9DiLAgAAGwUV0WpCTCx3bgiKK6dPAlzQcGQ5aAbZkqnbhHnkSb3UX2E7Pv3KO52cBbC3d4gpL30ObmthJJ/CZVxUR4QR+/cmeqPAQO4CE3t5gSn3V9m1LzVxkGTU3Z865l0B/PkGadhS6vth1nmlL42EN2KdDbkitsN2iS2yjIPWbJnt2BfNik4DXIiIOZUfBbMtNXBPZy+RbtjIGYf7c/ORDefJceEvSWoJx7MVhI6j85L6zRiOzo9S12u/ROPZk98ACNzKOgAFEpJJCYTRcp1TsT7JhUz3c6xzz7vtvvnsM+reTI5K9khjOL6LHvBjdlHDhT2WQILkDRFfYxBFEOfzqFklo11CSKjKRj6CouvAGK7ILIldYaQIV17S9J7Jk15TlNLhX6lO6XIrNi8NQ5uqidKDdj7+Wd51qPw/RDoPSqNJzKxFZaYVuOPLoeuuB0wkgfw9/BYqieYBTGgcQAP77T7lSOe283BjryZAQyE/ojXfQHuWItXNVYUH4huswKC1AzdK20DUycTd/W7GEdKNxeaapbP4HA2sl3hOI0WM3JwOXoTCu8lUf+RWSaDyROD8hNqskDX+ZgqroL3jEbe+qygxtQBP9MrBZ2Ok9GWgJebA2KWn54MqDrMh2Lf91CONIB1KrN/WFtgykfYgdeqwB1pACZzxGxcfmlp2Vuw0+tYL4gqqX2kWly9kr+fNMnoPHYDvpuW/lXS28eKAxt7EoXHdzh0A163tfeJ882pJ+jYI44LI5vZh9YL9Jbj9H+Y+XG14Cbb0u+5cHhch4ZHQY19+jCG4w+XimiBajg1LN/MSzzf9hL8/Z4UXNOG6vKfLXnZaotFWFWhJidWhTicCnLb/xrNJuIxRrTYrM4rMxIm4Ig0ii4sMdv89D8urPUCSyaHOt4cZcQ3wrJNpAWKZxgsVpZhcqKByBumABpgwTtf93nOs0OXGohYN3INlZAagIBABIKsNfsgpbxu+HVtkpVQ2yY/yuMqWRzPM2fq+CuITC7tpH/eZ17woHeMM3mFhqaqXs6bIUdPwALnN/DrF96GnfyvmuG8Cw2+2CSyjp5aMjNTDl3yhFszJ7uchgFMQeQlYw7WZ5CGJp5OYtpVnOEpjYWULnvuUB+SUsbj5DBuOlvUeV/57JcLYQkAbZ7vapsymdiGNETxPjGNWH8EBPqXzbHxm+LEP934rWIcGBLJFWiOMpiDEJLpIG+vrPIoULnzXTp9liri7dd2scQYYJhQIorDJVqT2CJntpKf497SM9f9BWWawt2aX5KeF/hAY46f4Blm8Sd7FHoeYQyEElzx/BHmm6nvxk8nCu74cbtg4ACHXVwZKJp++gr5TN8G8KeBNWblWYeyNx/RDLT7aGbTrF15MUTJQqtEBYZdXAPbbkv1alTDhbmGbFxJN00JWumhQ7MynoyfC0RFi1XvA5XW+I6qApBIfXCulXFQwAB57m1TNl6pXRrXnl5aX5ivHc3eQ1HCHPx4yl6Ki86EITfS82sMC4g/GNslPuYWuaV7ZHxeaFdvqYmLbxAJ/QPRr+HhsQYd4Z5TlcMmL25W08D//weYn3O13ZOHx1Ws1wTeC+WgAoDi4xaTAL4/VQRDAsb0pXCR03qO91H6Jog7XfxqPFIM1cAaBOmXmqgxUX23p5GZzveloeRUydUFtxPgQfNIfoK1qMeHjR6IqRwn26ulHCY5vVkD10I+DgeXf35b23Eu/jinZ/V5bxcyeSGWKMl+hA6dk5DoyNy55UJoML7TFRIHBGp+ly5V+QftsP5zv0QPnSPZ+HunsG5Ba2PRJhFeWTbHIZKrBvxRibd57xV4oobH3us9psH/h+DHOwBKZyA5ZV2ybPbaBkWlWMLBZoYzvRaGRLsMc7ai808902ZOSHYklP/+oPW4bI7/YoLeHmCW4pKY/Wum10tgovl1FDGHMox0/Zg10ZrEndpFHSndXB3WHv5iq80HMVepcDzQYjzIR0dOHJj5sX4ZdE39FPDZX10m/ZqsGN6WAdvw2ujL/LThU3Xja0ydUr8Yl4MRFMd++7pzXHkmO0PtQ+GmkXuif86C08sSMTzI6eB6r7v1c634EfEj17ZNBHNMpCEUEzI2E4S+wnsTOWf6sYSfakm/lNXgK7doNpzsF7KDldo3JFNmK+PE2PoYcFK2fgmW/VsF/3nZjRnubtSi2HsmIqV8Fr3ug6MDmBPio/VmI95CZzOTBezQwp6rNrGfZp87oo3WRgSLiKj7qjgtqIStSdRKE488CSKv69n606JbtPgdr7E9zVql/4otNhKrGxDNcLaG1Na6BX+iuzC8+HtMo1S3LO/C1U8zZqafxBC2+OCOq2ZI1QcIIPfE6JWGkOIMGkg3+yejgbspYgs4htcg2FhGxKD1RiUrCRBWmNMCXMJSmXiVH3DrJevwj1Nf96+vfm94yboCHrRDh66w21zd8I/Pv/fv93+rn7ejn936XPf4Z8OXYNeb8/qCyIFHgkmdUR7pDX1rv3cVIagIGWgR8svmoX/SCRroSfN0d37NxyqFDrAukkqa2th8D0sZ6WHuekw89Hf7xvxXnFKhyK1MQvG6WBRqVxeSMPr2OUM4lRT55/ouEOX8SUezWop1i/ffateDUzIJctYAlmj4B1ZSjXmtuf3wx/7vQ8d/kl5P7lYfsfeNuSeBPknvdVTyOfLw11Bc+s1CVDUZRsx387XyklYmNK3oIuPr1gwIOMkajdOGBIbb6KxfinMjSl4bjG994N6oS1fl/+ewzJzKsfhDU8O4uKN5yF8QVRZqlm8K8MpaD1I5U1GQmswp9OYe4YzLm/GR2qcZ4HwsfOK+NWdHiMKo6t4RSh3cWNFxm9LnhlIzG2A8PYwJ4hWSmGdE+iS26TmwzI8jLu7pAJHXyrCFvZ1Vqgwcg5PTGlrIJ3NrGMUR0oR/je8Y3BXBG9Hfm4f3E23ls554SRYNOohKR1BZhV65hTr2+pM/r/vVe9exAAVPr5gu48tf93dQ/1pndBf/5V/+Wv/Br/tf+/5lM23voJo0cagAZC5bAiGSmbwvxrq32zquLDRDeX0nJh3ilX6YwdZrGiUV6trE/d//TZganbPhHYXiJIBv1C1zDk+I0hcUjpRfjFpVOjb+/kzG8cYS8DXAf0nL3a9j63r0e6dDsnq0Bd+70J5ukRz5y+UfaocLQMCt5WkcWFeVCfk1/yn8c8jli6wYQsKO9hzM6v4yRC7ZojSErCoTPhc70VKfRKWPe8TM7ocvBdpRGxabs+9az21f2aTt69ej+2riBclud3HtiHjxbHUEsQZJV4LVE2P92Ao4d4iUmKvePSK39/EWJ8wb8Wx2u74f9zl5qWLlQO5PWVIYES/bSNi0ghTQFDWkINvMYBJi4DRIi7mUgXB34gGtWyyhDlqvKpYc9Zi2FkcfJm4D8wDMowem8AufrKDJMFKpcCiKJIMxkWgvjh+ZV0iVU8AuHOyfxKQfTej6igealB8QwtIpfIUVv2IYczgg3COSWf9D2G9dZv437XnpgX3eV+w4iTvEjvOC5JdgXsg8OwXz0EMdMh5fpy0Vu+KbmxpdH7G8lEWUpzoiBWeol3UwuiwqrygeCVekQE+kATjUdKFPlkZ9WdDqRGMhlaLs/cDwYs8Eas30mT2FwzowvcqOsNNigfAHmIUKKkf3qsOFnHgQtFcswNZAdQGmXkEu4tI9Xm0BbrfGecB0/iio7WM8yfgUScunFFj8tn7iiqEcWqYK2N6qZ+1h7scKabWu9sDbMgHZ6AkE0/Jlc9Dgi4szTvd+1fpUOxREXwN66ngOjuo9D3jj6UOkhWfIwk3vhKFDS682nN2ZOmGb0nYr+K0Xq6beK8JcSCY2TkMNiR2l1XIGtDnrbJSEnn/+dxNKLWcQf9P7ht/G9Gy1xeKaLP2Uov/gg+9sXL9Du+s0/zyhe++tM/9MyKw34sLWqHi1cmIgvuSzgJfhH2w3+qAJGSL7k48ONYKz1Q9CBJ9/33aAy7pMeA5jUkYO+aoJEJbpaOm3W4EaWY2rEWyBV/PdsrHaAAdCvNFxoG3GdSsrWeSNrGBxNsnvGFoU+aB4DHbjFwuUYGfHwpcD6MIDo4b3WOPPahwg+JjYITzMCvJSOP9dgLRrQV60hAS9glK27jfwWiAYnDzkkbYlRl2YBGzCtcIu6ue89MLydtbzcmb9bu/l+kwi8Nhap9qWA1UJ9x9MIwe4oKj23NeMHZX5s1KJrRTrUIJjl5U+syXbGLvHBL5VPK/1BsgNYA1ngjgqNMNsDgw90BPiTz4F3fMgxS1itR0THlcTnwIOJx7e9ePCQh+ER1AilB5gTBxXV5CTdzAo1SL6kxXd0orRPqrhvsoN2awiRG2AAM3qjSzz+mxvA1SdsCBE+cIf/etz/D3z607Zut9R2z2LmZxf47V83xvVl/l+KyjyJO2AzAcm9WYDfluVg2pfyQAUtaJrx56uS/ymhaJ3GwNwHE/zqu9K16KMBTnm5E/iuxyVzDTmfEy5+zsC4i3ZB2HCmP5s1EOG+UsNnCI2IeSPS5vuZEaUmKYQ6Sil08k9Nn6Fyd/xf4ZpQEBb10tclVXo7IDORb2CpyM+USVNE+cdhd6lj82pgp0bJbD/xQkVu/h4eEpWSoOrf4u/QAcnQUlhX3dS7XI56eplpKlssENyiWlwaXHw/EB5q49UOqM7Cqrldo1yqdz/q7oq8OzyHBLbU0D79uo/idpZhV/RcsphfNOjw6I5VwKyFElF33ibi0svu0McnzIqF6A+nEoiQ91PhE02WzRmycFpnnBOP0yem1JSbI2/vZxtA7+HPqe1pcWZobIq1JO6ZFZ/pxqb1Y2uKmA/dXBqfpQazCG/MTqLq49kgGE7q1T3TeqW/A+hGEj2Pe9EeI1WSZkJn1VdVgepMU3z2WAEOHMQzmLXOhTk+w12q10Dly72c07lc0ylOWybpgW3D36Fv0ZQbwLu9e3F8d/Tq6OulExDFypzKuHju7oYdJ945AAAJHadeXT8Q/oFLFfKfWlHXwGSLVk52AHM5WLtkhxegBXv1vfH8nKkCOZH1+HJ9Z3QLz4QFRFB0McWuT2iveLpobJ68gLxaIhfROTnfEuSfWoEYjm6mVgV0e4a4U4eEyFlBuUrLkZ7wuEK57dHCYASEBYodrGMl+s1regwqArwOiif9U7BT3+k0QoZBU8o+BJTZHxz7fHkjwuHvRHU47Yf+Ad2ux0FOG5wZv8w6w92mIV/uO3K5yWaxynCJBzW2iI4HXMa1mwB7Z7b3dsVWgXmdVrar4WGEc0S+oC5dli8yCwsBTLdoNNh/x7+wKyjQr5GAwSzdSX0aoUQ5lzzzVhd99KjGxh8tThq8xbaQBxaR3+85ybTpCcgaJVARwwM/cfTsOOpItXa7jdOqrH1i3QB+NEixy2DfBb/6+S4VvOgun9kaGJYOc/yy0u0WOwFK4JIsZXYIlc9naqenPdDSahK++LzrAN/D/QsA0TEUtvBWunE4N4F+FDBB7F9Jq7Ss4Y+R00B1I8fqkaYIAfeWA5YRuIru5SfL5qvOXJAUYk9gQtW2hPcNx2X5vbR//tE6bklVTfTevSJpt+ZiTS8OBeDs1HhRyaFi1XgdL8WAkKkwKuD4rLjNx9i+4LX+Atc/dsFuvhaZmUW2f/q1BmxWf5OW5u1J8wzvKX2pjNkstcXy3M2bYwxPADRMVbCXH9/cwKOB2c24EeEPs3FrZIdaoHfli+LqNII8z17cA/qMnrNOG1nr2apmRJNiUWdw6BFOm7h1WukQvDEMumAZMmOCtaY6+XXCLIxbQwtoAPYCmsO/tI7CtcxakIokk+swTm15r5GxvEZZrVx3gS1ekrZxZvaPYI+eafzgupwkEhmAGLVxm3GlOcVBC+rHsrt1NyMq34jknpG8UYEiTzVC7brVGGMEjCo4AsTxwhCzZb+En12Pj5k5+hJtid6CLX2rUSPieENBvv4SL6H//AgpJCYxzk4jO9eBghJVteBFsswk2YfbxFdWdyA1u81kf1xwhgaJS1HL7MAbf62yuCrvqxWxl9gwq6tkhgp0XuMiBYCCO6CS7NDRnKSZLOlYnI98qps4Qiagj6fZ9j8mD8QV9XT2Z5WrLfwm7o68e1G8OzB7x0jhG4XWHM6e6UKUAP2CT+jCRsKaFbfroVhf7GoC5r42dPwLOAWdnP57h+5fcw6zK/En5/tqDIKl0vyr3/4z6Kw+803cNijKzam3OfjMwPyMoIaZk0k7mYMgsKvgZOv7MwIaBopZlFDHb68osGcZPKIBm9Z3MTFGtAGGUPSTsTcrjMQddM9vNhebYgQJm8ZL31sVWsI8OwiYo1WMnvNRYF0d9BBuMgKJkAFKbRv8teM8HgrjdoAdVgZJ4T37gJsMB9v/iQunIekp+x0ok5l/9neyRfLbaQbzFDpT+FZfybaUDMXHrK18TuXZaOzr/6y1BLZuOfKnDCJrbxp1VDg6/Ht90J8O5Iz+uTbNmTbQTq181e55blkL+lwJF9J3Pzgj2EwTchdkxJj+Jz+rOe1EkoHXqb4tmjq62ZlaU0RXwSx1H0b0lLf4paYX57m2H3uExeh2sU6mK2SFsOFerDbZdxxlM64+G4SI2cj+iP6rD3qxbsWtpUjX77FQ7TV2//PpoTNCA4zBjo6Bo5q78AIH10VCbaEN65+S34q/Is1opgbR7vx66WjnRfN+qf4bQK7/IHJE7NdLu5hGmkEnTV57D33OUFcoWirjMzOrJbcy4kCBvTmhWG8bv9ofIwUta1je3L7E0PVbI7Umy2qmC14wLY+qqn1kC1GdM2FLDXWYZvKeRC4KqBoTEZvAguDxjQpPzfmXI0BEQkafmcB1nXFO/SFgDx1qCy4hkW5Mrf2Zb9+RHOMknrFiX0dz/4t4Hb8EAQdzS4qPKqEymHZAnewtK0TTGkI01WIc8shgdHro0DjTHQlQMb8rbgskf5ZJX/qDH81tlKCtq84N68kGW0RlGRrUmnmgYxWmK9kaWUQFQDfz8dBXcwC//SBnzK+bvaNB6OnzusYbnvc+FgpynIe+bW3180iTE4Zax+AoF7BWIrnG2AH0Uj64bHN011fJ6f4yso4zlKoOYXtQeSbHA+I0jLgNeWNsMBuU9PwQRBG56Ks0OflMVQaeZ1MxgAZfJctzaRRl0QfiVkrKhHe5PnPNp8/Weaoy78e8uYWk7ZZMhh+djxZfoD5eiC5pGmIKF8RANpcg4B93Vf9dFVTybSe5JEBGA2uq7MILkUhy6+FFKSwO+YoXJIfeGrcAc887CzzuEdzrXpA71796ejH8TkQN2V1VdMjLItmenLQbCaKkXeF6xNi8PT7VW7doHnd8s9DrTx4sMsemrfivWdw0ewZT1YbL8Se3RI/p2YlOm345TszP4LpiVmygNTPDG9AcXjrdC9rFTHstRz4FGD4H3JmYQDEyA53hZ2qoC+HX+1W+4dwiEuDKEUmFCaI1kQzuof8NqQ3N1GpsEW/iPedGz+LzZEA40E5ko9PY/y1i0JIAzcqhLSkdV8DhC8ZORL8jLNMUmZYSksaSAq0YjnWlcqcQPj09cIinTu1BG+txdD1OBjCVj9XAO9IaXWi95MaeNYXc+QVQMl5u1wWMPVUNs/r5yuSF/LGYQhMP4khO/iUVU2cRkUMLWodQWKvIk8xl64AGN48eJlYhsrSjEF/tBjO/no8qLqPlPJoaQ7LqmAX+Q/mUbh3nvDc4yP8TC2OS93ahxrebxagT0/z2uvx8PKCe5H26EXq7GP/OJKh8hzBLEEXJ/Y7S94lDtgfbWMjew22Hy3VfBVZE0U1mLT+wyf+6txid1LZMoM3/2YthZARdEphTbLjBHeGK88JLMOiuqoiIUTZefNdg6I6wjmbHtDFjp/3Hd8vqceFkklC3WVeS+ABTtdYkKiT1Y6tC4C9NZ+I+hisH9eMxJs/KccIo9kQueFLB6uOnMMLdO3o/fhPO5rZ+JUabx/LyMLKyxTHv8ZpWtt9S7QEx4ABQLsm8yoSodYF+f1xO5FhooHfJNDzCvALTfshyYHe58m5Tcvst/mJCyssUx7zkogZtk/NTBJg5qzkVSpPdrV7jNvBuIp5nMQZPDRRj8K78G9QyJ2OWQlejyjJ5As0rA8F1gz3U6TZocP26voDPbcKF9WAuRPB+MqM8ljSISgy2+K/VRWgXFTXspKh0ok8IIsdw2x3VLyxaxNXbMLT6KBq921fUuNhA3gDGXo6yMToqsGWvZhKuWQk2KTWOE0dqfRWgYl3WvDmCnJprsTHDm+JO5xUEp1KChDYo46uwSyKHku/JEzd6SojhM8oAsszHkt2fxUfHKWWkLIZu2DWfxCabjFY7+P/CKdEuZ/vvdjR0QrVOy2ZCW5mv4rKQa98DjNGWlaEZlfJaruCO9XVlFig8zDhO6noBo/rN/sIOYeDFlyY2eJ9mHxw4L0bzSxrREfkDHBixi1eb/2jO1Sv5fL19CzkE7FM9lvMfsQp6l0xK6uzfF3PQ7U8oDxBhyyvLwURB9P3gI9o1kuwg0NIg1ojacXbAj/ikMvI+k5uoKnI7ga+RVWCNqRKYn/Gig2biHAuEcMyodic9ISJnl8zWsYxRGxj/9A5nwuMuEdSrpkzvvIK/QW2BQtSZBBFG2dqDA9Cv+AG01S6VDA/t0i5ByF1ucxro2Dchg0KailVVgFUaKG+UtmA29bLglHtMjPfN/bqVD4l2eLsJhaTtWwjm6RqWzyUDBHVuXsbuz0Ul3vMfZBC82zSjqje0EovMCSftL2uc1Y+L9rlXVKuPTFLptqT9bShO2k7DUm73EQfF+o4DLb7LQediiwEWhh5VDDPMSCJNxG2AaJiKW3kE87hYfkSb5bswTxPrQ+YGAQPt+WwUyKr+Qh8aBqOftA696SSEt0zaW+tFcPVuTl8bYRnw0sP0MJLHpL17Btvpo+bIPiF5QILPN1pRiFGOCxv1uV4+gp0tJ1fs7bFvY5sCZJH/oC4rWHbY2unbzAJ5fqfKXnSOMcFvsrktjVwW74X70v6qFUl2au/YX5zf17a8w2c8iMeFU5Ajhr1BxtQtk28jvVX3yygLgaHcaNVV96J82wu5d0TOZtFNLdEyU8iUeOTkGnbKO1CiJTl89F18vRVPlIe/eg6V+Hywr5jW0dvDRjFVEXUKMF8wTIkQ8URMk4dbj5zjc88dqECw8AIuDrLEfMuK+QzM4TLjk9pD5gcRvLxp974vz1KsBSlQAzXdgUSLkC4cJs6ksFSl8XrD6I1vUocO6utZJjCyeqX/0QUMePyNamJKlWAKm0BqzkSX05/ws0n8rIHZlpJjgNTgDqQFKHssdC03383JRGrRlCSCLXeZdOJdNzoIbvMBHITRBw+mhUms3KXKnf3r83QpapxDY+/8stDQSrkerMskVL0Rhe6rFcl1kTCgBLS6kNnzGXo2Nf9eF/7fTvXQcNV5ltHYfaO95OXgdippZRhN7dZQ7znUQlqq2UTSN9pGnhffcSEYJPLvkTfvykxUjtk7/CCOElXLKf2jVnybLuP28S1qpLDBzGgrKfo/OOc7XJYr6TQIHddsZtbK0ToL9NaW4AC8pLCsnp9x+vxjPuTCX53XlQUSFewLep+7z7NziDi5C7LZlTKxjveq2YF5W7Q9KSa44L49Qsavu/M95uNU9kgW2heqYZ1die/MILSwD1crxoDKN8ULyZQ8Ru7rtXKbPp1pTe8ejuI0L+DHOZQG32SaoUUaz6FW96jLDlprWfWXB4hTQCQY1BSdpzy+j54rGuZTHDoTQrJUshJes87GrlFkWmjFsnQMx3Rym515FDINUBDyL1zm1MVjmeFAsv5lXjLycGGwiXMDt8nVZWmTTS5tXoSDBKnfX5LkoVkFJV+sEgwjw/dpl2Ejy9nJ85NRwxFk5sbfRxqgbkGfPS3upbBSS7tsPTuHY4ADLq6S/GKWRb0ziDMyKH7RuWZSqx0uXm7rG8+svZ53PRQ78BzKvGvOx/ElUnChJKn4wa7xbuoug4M+hFFqF4Wh6hv0gAR3k4y7jvCzrsBF/eo4rrdQf/Yz9tC+MRgohXFbVetRazbZg4lLNawWCAm9DANC9pmtZJVOC0k2TBIghZgZ89oBjkP/eCCkEricZR17/iIB+pgwrccW8B67UCo5l1+rFWpYJwD25gsMAHAB+EXRxwj1SuGu4UqNubZ0MiiutLhvm9SgEiVvCmUEM41nVvAO8MpBo9DTT0DK6tFjFyjnx9n1dpOh05F9hJwNWFbeWRWEME68HrzW+ryJaWwGlw4H138dZz0tqRalOt1kH+cWH80JjgByJBB3gPfk060Z3K91hob5EwO0ts6dV69WcfnoJT5p53dIe2i8VdckNkmllZLaI6okMfsgmQ7yNHRWBgO999JOc8KOnWVIEGn//8rTAoUE91u8BKb5gniWzbENpJpI7nhg3/b9liAiKx4kAWZUldrDAbFndmQ6uw6iMtJmpFl4jpHwm1SzEe1z7VRlM59v8oKGsufL0zR5ydUF8vNnRqcqgoN4tJ+syS/kEpuNBWB6P3QOdIYgobiibXkvAH15+GEiBicmbBtMpqsgyKmP5QMl4CSwaLzFxANq2+CUrX+HkumY5zW2vWuRBnLTbz/hH0Rkacte2n/TMG/Vu0wxelvgn89T6oPlGDEzYChYj/3GSgFovc5cSTseP6LsWzXmTNGAm3FccP6M3khroulvmEW3mUtUVsNFpftmyjT3wjg4kLkOqk7vW+CUayII/NDv3I9VuIr7GzwdMB7aAUFrx0MfqesDwbBvZ5hWGE3VRcXsC9gL5uOHW2vEhIbEb6J+JCqb+/bkgfkAl/scGZZ80cBW0i3Mf2DbaJjYc8Xy393xGwygkhEWh6xne4dNXydIPC9tMoGxyiyhvmXZmhAAAAAAAAAAAAAAAAAA==";
+const pages = {
+home: `
+<section class="home">
+<img class="teacher-art" src="${illustration}" alt="Line illustration of a teacher working at a desk beside a technical diagram">
+<div>
+<p>I am an engineering educator and researcher in Electronics and Communication Engineering. Teaching has been a defining part of my professional life, and I value the opportunity to help students understand technical ideas, build confidence and see how engineering knowledge can be applied.</p>
+<p>My academic work has also led me into research in image processing and biomedical imaging. I completed my Ph.D. at Koneru Lakshmaiah Education Foundation in 2026. My doctoral research focused on retinal image segmentation for the accurate diagnosis of diabetic retinopathy.</p>
+<p>This site brings together my teaching experience, research, publications and continuing professional learning.</p>
+</div>
+</section>`,
+research: `
+<h2>Research</h2>
+<h3>Doctoral research</h3>
+<div class="item"><strong>Retinal Image Segmentation for Accurate Diagnosis of Diabetic Retinopathy</strong><br><span class="meta">Ph.D. thesis · Electronics and Communication Engineering · 2026</span><br>Koneru Lakshmaiah Education Foundation</div>
+<p>My doctoral research focused on retinal image segmentation and computational image-processing approaches relevant to the analysis of diabetic retinopathy.</p>
+<h3>Publications</h3>
+<div class="item">Azra Fatima and E. Kiran Kumar. “Retinal Vasculature Segmentation Based on Morphology and Pixel Level Classification.” <em>International Journal of Intelligent Engineering and Systems</em>, 2023. <a class="textlink" href="https://inass.org/wp-content/uploads/2023/03/2023063051-2.pdf" target="_blank" rel="noopener">Read paper</a>.</div>
+<div class="item">Fatima, A., and Kumar, E. K. (2024). “Composite localization for OD segmentation from retinal images through circular hough transform.” <em>Traitement du Signal</em>, 41(6), 3295–3304. <a class="textlink" href="https://doi.org/10.18280/ts.410645" target="_blank" rel="noopener">View DOI</a>.</div>
+<h3>Research areas reflected in my work</h3>
+<p>Retinal image analysis · Biomedical image segmentation · Optic disc localization · Image processing</p>`,
+teaching: `
+<h2>Teaching</h2>
+<p>Teaching and academic leadership have been central to my work in engineering education. Alongside classroom teaching, I have taken on departmental responsibilities and continued to develop my knowledge through faculty development programmes and professional courses.</p>
+<h3>Academic appointments</h3>
+<div class="item"><strong>Head of Department</strong><br>Joginpally B. R. Engineering College<br><span class="meta">June 2017 – Present</span></div>
+<div class="item"><strong>Assistant Professor</strong><br>VIF College of Engineering and Technology<br><span class="meta">June 2013 – March 2017</span></div>
+<h3>Faculty development and professional learning</h3>
+<div class="item"><strong>AI, ML, DL for Autonomous Vehicles</strong> <span class="meta">· 28 July – 1 August 2025</span></div>
+<div class="item"><strong>Deep Learning in Biomedical Imaging</strong> <span class="meta">· 20–25 January 2025</span></div>
+<div class="item"><strong>IEEE Recent Advances in Signal Processing</strong> <span class="meta">· 25–29 November 2024</span></div>
+<div class="item"><strong>Engineering Tomorrow’s Cars: Embedded Systems</strong> <span class="meta">· 14–19 October 2024</span></div>
+<div class="item"><strong>Introduction to Internet of Things</strong> <span class="meta">· July–October 2024</span></div>
+<div class="item"><strong>Python for Data Science</strong> <span class="meta">· July–August 2024</span></div>
+<h3>NPTEL certifications</h3>
+<div class="item"><strong>Introduction to Internet of Things</strong> · 85% · July–October 2024</div>
+<div class="item"><strong>Python for Data Science</strong> · 66% · July–August 2024</div>`,
+cv: `
+<h2>Curriculum Vitae</h2>
+<div class="cvrow"><div class="cvlabel">Education</div><div>
+<div class="item"><strong>Ph.D., Electronics and Communication Engineering</strong><br>Koneru Lakshmaiah Education Foundation · 2026<br><span class="meta">Thesis: Retinal Image Segmentation for Accurate Diagnosis of Diabetic Retinopathy</span></div>
+<div class="item"><strong>M.Tech., Embedded Systems</strong><br>Jawaharlal Nehru Technological University Hyderabad · 2012 · First Class with Distinction</div>
+<div class="item"><strong>B.Tech., Electronics and Communication Engineering</strong><br>Jawaharlal Nehru Technological University · 2008</div>
+</div></div>
+<div class="cvrow"><div class="cvlabel">Appointments</div><div>
+<div class="item"><strong>Head of Department</strong>, Joginpally B. R. Engineering College · June 2017–Present</div>
+<div class="item"><strong>Assistant Professor</strong>, VIF College of Engineering and Technology · June 2013–March 2017</div>
+</div></div>
+<div class="cvrow"><div class="cvlabel">Publications</div><div>
+<div class="item">“Retinal Vasculature Segmentation Based on Morphology and Pixel Level Classification.” 2023. <a class="textlink" href="https://inass.org/wp-content/uploads/2023/03/2023063051-2.pdf" target="_blank" rel="noopener">Read paper</a>.</div>
+<div class="item">“Composite localization for OD segmentation from retinal images through circular hough transform.” 2024. <a class="textlink" href="https://doi.org/10.18280/ts.410645" target="_blank" rel="noopener">DOI</a>.</div>
+</div></div>
+<div class="cvrow"><div class="cvlabel">Professional learning</div><div>
+<div class="item">Faculty development and training in autonomous vehicles, biomedical imaging, signal processing, embedded systems, the Internet of Things and Python for Data Science (2024–2025).</div>
+<div class="item">NPTEL: Introduction to Internet of Things (85%); Python for Data Science (66%).</div>
+</div></div>
+<div class="actions"><button type="button" onclick="window.print()">Print / Save CV as PDF</button></div>`
+};
+function render(page){
+ const key=Object.prototype.hasOwnProperty.call(pages,page)?page:"home";
+ document.getElementById("content").innerHTML=pages[key];
+ document.querySelectorAll("nav a").forEach(a=>{
+  if(a.dataset.page===key)a.setAttribute("aria-current","page");
+  else a.removeAttribute("aria-current");
+ });
+}
+document.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",e=>{
+ e.preventDefault();history.pushState(null,"","#"+a.dataset.page);render(a.dataset.page);
+}));
+window.addEventListener("popstate",()=>render(location.hash.slice(1)));
+render(location.hash.slice(1));
+</script>
+</body>
+</html>
